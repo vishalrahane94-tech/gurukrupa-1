@@ -4,8 +4,9 @@
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.vishalrahane94_tech.twa",
-      "sha256_cert_fingerprints":
-        ["A6:2A:DF:58:4C:9B:80:80:9D:2A:55:2F:DB:07:B1:E4:D6:4C:E1:51:F0:92:C1:01:B2:2E:AA:38:E4:CC:88:26"]
+      "sha256_cert_fingerprints": [
+        "A6:2A:DF:58:4C:9B:80:80:9D:2A:55:2F:DB:07:B1:E4:D6:4C:E1:51:F0:92:C1:01:B2:2E:AA:38:E4:CC:88:26"
+      ]
     }
   }
 ]
